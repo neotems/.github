@@ -50,7 +50,7 @@
 - **开发者**：关注底层技术，愿成为首批测试用户。
 - **合作伙伴**：寻求 AI 技术落地的企业或机构。
 
-> 📩 **加入早期名单**：发送邮件至 `contact@zhihejiuzhang.ai`，主题注明「早期关注」。
+> 📩 **加入早期名单**：发送邮件至 `neopen.dev@gmail.com`，主题注明「早期关注」。
 
 ---
 
@@ -68,7 +68,7 @@
 ## 📬 联系我们 (Contact)
 
 - 🌐 **官网**: https://helpenx.com/
-- 📧 **邮箱**: [建设中 / Coming Soon](#)
+- 📧 **邮箱**: [neopen.dev@gmail.com](neopen.dev@gmail.com)
 - 💬 **社区**: [微信群/Discord 筹备中](#)
 
 ---
